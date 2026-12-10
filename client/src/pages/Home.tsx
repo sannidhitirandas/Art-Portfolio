@@ -110,6 +110,19 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="featured-artwork-section sheet-over pin-sheet" aria-labelledby="featured-artwork-title">
+        <div className="featured-artwork-section__inner">
+          <FadeIn className="featured-artwork-section__image-wrap">
+            <img src="/church.webp" alt="Highly detailed black-ink illustration of an ornate church interior, viewed from below." loading="lazy" />
+          </FadeIn>
+          <FadeIn className="featured-artwork-section__copy" delay={0.12}>
+            <p className="eyebrow">A PERSONAL FAVOURITE</p>
+            <h2 id="featured-artwork-title">A Study in <em>Details.</em></h2>
+            <p>This is my most detailed artwork, and one of my favourite pieces I’ve ever created.</p>
+          </FadeIn>
+        </div>
+      </section>
+
       <section className="collab-section section-pad sheet-over sheet-over--collab" id="collaborate" aria-labelledby="collab-title">
         <FadeIn className="collab-section__intro">
           <p className="eyebrow">LET’S MAKE SOMETHING MEANINGFUL</p>
