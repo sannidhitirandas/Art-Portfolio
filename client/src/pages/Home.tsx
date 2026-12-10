@@ -134,11 +134,7 @@ export default function Home() {
           </div>
           <p className="collab-section__note">Art supplies, stationery, and creative brands are especially close to my heart.</p>
           <div className="collab-section__contact">
-            <img src="/instagram-pfp.jpg" alt="Sunny's illustrated Instagram profile picture" />
-            <div>
-              <a href="https://www.instagram.com/artistic._.sunny/" target="_blank" rel="noreferrer">@artistic._.sunny <span aria-hidden="true">↗</span></a>
-              <a href={"mailto:" + portfolioCopy.email}>{portfolioCopy.email} <span aria-hidden="true">↗</span></a>
-            </div>
+            <a href={"mailto:" + portfolioCopy.email}>{portfolioCopy.email} <span aria-hidden="true">↗</span></a>
           </div>
         </FadeIn>
       </section>
