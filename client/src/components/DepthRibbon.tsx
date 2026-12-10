@@ -688,6 +688,10 @@ const DepthRibbon = forwardRef<DepthRibbonHandle, DepthRibbonProps>(
           const itemIdx = l.seq[v.card];
           const sprite = itemIdx >= 0 ? sprites.current.get(itemIdx) : undefined;
 
+          // Once the focused artwork is shown in the viewer, hide its canvas
+          // card so the same artwork is not rendered twice underneath the overlay.
+          if (s.overlayOn && v.card === s.focusCard) continue;
+
           let alpha = fogAlpha(v.dist);
           if (focused && v.card !== s.focusCard) alpha *= 1 - 0.8 * F;
           if (v.card === s.focusCard) alpha = Math.max(alpha, F);
